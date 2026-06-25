@@ -1,0 +1,53 @@
+{
+  "name": "careertwin-backend",
+  "version": "1.0.0",
+  "description": "CareerTwin AI Backend Core Services",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "dev": "nodemon src/server.js",
+    "start": "node src/server.js",
+    "test": "vitest run",
+    "lint": "eslint src/**/*.js",
+    "format": "prettier --write src/**/*.js",
+    "prisma:generate": "prisma generate",
+    "prisma:migrate": "prisma migrate dev"
+  },
+  "dependencies": {
+    "@google/genai": "^2.10.0",
+    "@google/generative-ai": "^0.24.1",
+    "@prisma/client": "^5.14.0",
+    "axios": "^1.18.1",
+    "bcrypt": "^5.1.1",
+    "cheerio": "^1.2.0",
+    "chromadb": "^3.4.3",
+    "cookie-parser": "^1.4.6",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "express-rate-limit": "^7.2.0",
+    "googleapis": "^173.0.0",
+    "helmet": "^7.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mammoth": "^1.12.0",
+    "ml-random-forest": "^2.1.0",
+    "multer": "^2.2.0",
+    "node-cron": "^4.5.0",
+    "pdf-parse": "^2.4.5",
+    "pdfkit": "^0.19.1",
+    "pino": "^9.1.0",
+    "pino-http": "^10.1.0",
+    "xss": "^1.0.15",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "eslint": "^8.57.0",
+    "husky": "^9.0.11",
+    "lint-staged": "^15.2.5",
+    "nodemon": "^3.1.0",
+    "prettier": "^3.2.5",
+    "prisma": "^5.14.0",
+    "supertest": "^7.0.0",
+    "vitest": "^1.6.0"
+  }
+}
