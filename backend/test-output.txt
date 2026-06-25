@@ -1,0 +1,44 @@
+
+> careertwin-backend@1.0.0 test
+> vitest run
+
+
+[7m[1m[36m RUN [39m[22m[27m [36mv1.6.1[39m [90mC:/Users/LENOVO/Desktop/CareerTwin/backend[39m
+
+ [32m✓[39m tests/scoringEngine.test.js [2m ([22m[2m3 tests[22m[2m)[22m[90m 7[2mms[22m[39m
+ [32m✓[39m tests/recommendationEngine.test.js [2m ([22m[2m1 test[22m[2m)[22m[90m 3[2mms[22m[39m
+ [32m✓[39m tests/predictionService.test.js [2m ([22m[2m3 tests[22m[2m)[22m[90m 5[2mms[22m[39m
+ [32m✓[39m tests/badgeEngine.test.js [2m ([22m[2m2 tests[22m[2m)[22m[90m 5[2mms[22m[39m
+ [32m✓[39m tests/analyticsService.test.js [2m ([22m[2m2 tests[22m[2m)[22m[90m 8[2mms[22m[39m
+ [32m✓[39m tests/recommendationService.test.js [2m ([22m[2m3 tests[22m[2m)[22m[90m 9[2mms[22m[39m
+ [32m✓[39m tests/roadmapGenerator.test.js [2m ([22m[2m2 tests[22m[2m)[22m[90m 6[2mms[22m[39m
+ [32m✓[39m tests/roadmapProgress.test.js [2m ([22m[2m1 test[22m[2m)[22m[90m 6[2mms[22m[39m
+ [32m✓[39m tests/resourceRepository.test.js [2m ([22m[2m5 tests[22m[2m)[22m[90m 187[2mms[22m[39m
+ [32m✓[39m tests/resourceService.test.js [2m ([22m[2m5 tests[22m[2m)[22m[90m 199[2mms[22m[39m
+ [32m✓[39m tests/rankingEngine.test.js [2m ([22m[2m1 test[22m[2m)[22m[90m 5[2mms[22m[39m
+ [32m✓[39m tests/streakEngine.test.js [2m ([22m[2m3 tests[22m[2m)[22m[90m 5[2mms[22m[39m
+ [32m✓[39m tests/featureEngineering.test.js [2m ([22m[2m2 tests[22m[2m)[22m[90m 5[2mms[22m[39m
+ [32m✓[39m tests/resourceAnalytics.test.js [2m ([22m[2m1 test[22m[2m)[22m[90m 4[2mms[22m[39m
+ [32m✓[39m tests/coachEngine.test.js [2m ([22m[2m1 test[22m[2m)[22m[90m 6[2mms[22m[39m
+ [32m✓[39m tests/backgroundJobs.test.js [2m ([22m[2m4 tests[22m[2m)[22m[90m 9[2mms[22m[39m
+ [32m✓[39m tests/roadmapOptimization.test.js [2m ([22m[2m2 tests[22m[2m)[22m[90m 6[2mms[22m[39m
+[90mstdout[2m | tests/roadmapOptimization.test.js[2m > [22m[2mRoadmap Optimization Service[2m > [22m[2mshould create compression adjustment for high performers[22m[39m
+[Roadmap Optimization] COMPRESSION on Roadmap r1
+
+[90mstdout[2m | tests/roadmapOptimization.test.js[2m > [22m[2mRoadmap Optimization Service[2m > [22m[2mshould create expansion adjustment for struggling learners[22m[39m
+[Roadmap Optimization] EXPANSION on Roadmap r1
+
+ [32m✓[39m tests/memoryEngine.test.js [2m ([22m[2m1 test[22m[2m)[22m[90m 5[2mms[22m[39m
+ [32m✓[39m tests/coachScore.test.js [2m ([22m[2m1 test[22m[2m)[22m[90m 5[2mms[22m[39m
+ [32m✓[39m tests/roadmapAnalytics.test.js [2m ([22m[2m1 test[22m[2m)[22m[90m 5[2mms[22m[39m
+ [32m✓[39m tests/syntheticData.test.js [2m ([22m[2m3 tests[22m[2m)[22m[90m 5[2mms[22m[39m
+ [32m✓[39m tests/coachInsights.test.js [2m ([22m[2m2 tests[22m[2m)[22m[90m 4[2mms[22m[39m
+ [32m✓[39m tests/coachEvents.test.js [2m ([22m[2m2 tests[22m[2m)[22m[90m 6[2mms[22m[39m
+[90mstdout[2m | tests/coachEvents.test.js[2m > [22m[2mCoach Event Service[2m > [22m[2mshould trigger an event successfully[22m[39m
+[AI Coach] Triggered INACTIVE_USER for User u1
+
+ [32m✓[39m tests/documentationProvider.test.js [2m ([22m[2m2 tests[22m[2m)[22m[90m 204[2mms[22m[39m
+ [32m✓[39m tests/personalityEngine.test.js [2m ([22m[2m3 tests[22m[2m)[22m[90m 3[2mms[22m[39m
+ [32m✓[39m tests/intentRouter.test.js [2m ([22m[2m2 tests[22m[2m)[22m[90m 5[2mms[22m[39m
+ [32m✓[39m tests/xpEngine.test.js [2m ([22m[2m2 tests[22m[2m)[22m[90m 17[2mms[22m[39m
+ [32m✓[39m tests/aiChat.test.js [2m ([22m[2m1 test[22m[2m)[22m[90m 164[2mms[22m[39m
